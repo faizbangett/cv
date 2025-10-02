@@ -1,0 +1,128 @@
+.footer {
+  background-color: var(--text-primary);
+  color: white;
+  padding: var(--spacing-3xl) 0 var(--spacing-lg);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+.footerContent {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: var(--spacing-2xl);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.brandSection {
+  max-width: 400px;
+}
+
+.brandName {
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--primary-light);
+  margin-bottom: var(--spacing-md);
+}
+
+.brandDescription {
+  color: var(--secondary-light);
+  line-height: 1.6;
+}
+
+.linksSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.sectionTitle {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  margin-bottom: var(--spacing-md);
+  color: white;
+}
+
+.linksList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkItem {
+  margin-bottom: var(--spacing-sm);
+}
+
+.link {
+  color: var(--secondary-light);
+  transition: var(--transition-base);
+}
+
+.link:hover {
+  color: var(--primary-light);
+}
+
+.socialSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.socialLinks {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  color: var(--secondary-light);
+  transition: var(--transition-base);
+}
+
+.socialLink:hover {
+  color: var(--primary-light);
+}
+
+.socialIcon {
+  font-size: var(--text-lg);
+}
+
+.socialLabel {
+  font-weight: 500;
+}
+
+.copyright {
+  border-top: 1px solid var(--secondary-dark);
+  padding-top: var(--spacing-lg);
+  text-align: center;
+}
+
+.copyright p {
+  color: var(--secondary-light);
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footerContent {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+  }
+  
+  .container {
+    padding: 0 var(--spacing-sm);
+  }
+  
+  .brandSection {
+    max-width: none;
+  }
+  
+  .socialLinks {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}

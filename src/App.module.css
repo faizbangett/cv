@@ -1,0 +1,12 @@
+.app {
+  min-height: 100vh;
+  background-color: var(--background-color);
+}
+
+.main {
+  padding-top: 70px;
+}
+
+.section {
+  scroll-margin-top: 70px;
+}

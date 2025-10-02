@@ -1,0 +1,48 @@
+.card {
+  background-color: var(--background-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  transition: var(--transition-base);
+}
+
+.hover:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Variants */
+.default {
+  padding: var(--spacing-lg);
+}
+
+.compact {
+  padding: var(--spacing-md);
+}
+
+.spacious {
+  padding: var(--spacing-xl);
+}
+
+.bordered {
+  border: 2px solid var(--border-color);
+}
+
+.elevated {
+  box-shadow: var(--shadow-md);
+}
+
+.elevated:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card {
+    margin: 0 var(--spacing-xs);
+  }
+  
+  .spacious {
+    padding: var(--spacing-lg);
+  }
+}
